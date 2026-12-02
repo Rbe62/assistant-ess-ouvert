@@ -1,0 +1,32 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "assistant-ess-ouvert",
+  "version": "0.1.0",
+  "description": "Structurer un projet associatif, lire un appel à projets, bâtir un budget et suivre les résultats.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Assistant ESS",
+        "shortDescription": "Projets associatifs et ESS",
+        "longDescription": "Aide les associations, coopératives et collectifs à structurer un projet, lire un appel à projets, construire un budget et définir des indicateurs simples. Ne contient ni compte connecté ni document privé.",
+        "category": "Business & Operations",
+        "defaultPrompt": [
+          "Aide-moi à structurer un projet associatif en une page.",
+          "Relis mon plan de financement et distingue acquis, demandé et reste à trouver.",
+          "Propose trois indicateurs simples pour suivre nos ateliers de réparation."
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Coût : 3 200 € de matériel et 1 800 € d’animation. Acquis : 1 000 €. Demandé : 2 500 €. Fais le point.",
+          "Comment préparer la lecture d’un appel à projets si je n’ai pas encore le règlement ?",
+          "Propose trois indicateurs anonymes pour dix ateliers de réparation en six mois."
+        ]
+      }
+    }
+  },
+  "author": {
+    "name": "Ruddy Bépoix"
+  },
+  "license": "CC-BY-4.0"
+}
